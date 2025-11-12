@@ -27,3 +27,5 @@ export const Persona: React.FC<PersonProps> = ({ name, age, hasDog }) => {
     </div>
   );
 };
+
+//*TEST*//
